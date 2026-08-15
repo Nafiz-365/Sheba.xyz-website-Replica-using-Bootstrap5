@@ -8,6 +8,7 @@
             Get Expert Professional Services at Home in Bangladesh | Nafiz Kamal
             Talha
         </title>
+
         <!-- Bootstrap Link -->
         <link
             href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
@@ -24,17 +25,23 @@
             rel="stylesheet"
         />
 
+        <!-- Bootstrap Icons -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+        />
+
         <!-- Internal CSS -->
         <link rel="stylesheet" href="CSS/style.css" />
     </head>
     <body>
         <!-- Navbar -->
         <nav class="navbar custom-navbar navbar-expand-sm bg-white sticky-top">
-            <div class="container py-1">
-                <a class="navbar-brand" href="#"
+            <div class="container py-2">
+                <a class="navbar-brand" href="#" aria-label="Sheba.xyz Home"
                     ><img
                         src="images/logo.svg"
-                        alt="logo"
+                        alt="Sheba.xyz Logo"
                         width="125"
                         class="img-fluid"
                 /></a>
@@ -51,12 +58,8 @@
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
                     <div class="navbar-nav ms-auto text-center">
-                        <a class="nav-link fw-bold text-black" href="#features"
-                            >Features</a
-                        >
-                        <a class="nav-link fw-bold text-black" href="#app"
-                            >App</a
-                        >
+                        <a class="nav-link" href="#features">Features</a>
+                        <a class="nav-link" href="#app">Download App</a>
                     </div>
                 </div>
             </div>
@@ -66,35 +69,36 @@
         <div
             class="container-fluid hero-container d-flex justify-content-center align-items-center"
         >
-            <div class="">
-                <div class="">
-                    <h1 class="text-center text-white motto">
-                        Your Personal Assistant
-                    </h1>
-                    <h2 class="text-center text-white fw-bold h4">
-                        One-stop solution for your services. Order any service,
-                        anytime.
+            <div class="w-100">
+                <div class="text-center mb-4">
+                    <h1 class="text-white motto">Your Personal Assistant</h1>
+                    <h2 class="text-white h4 mt-2">
+                        One-stop solution for all your service needs. Book any
+                        service, anytime.
                     </h2>
                 </div>
 
-                <div class="row px-2 my-4">
-                    <div class="col-sm-3 my-2">
-                        <div
-                            class="bg-white rounded py-3 d-flex justify-content-center align-items-center"
-                        >
-                            <img
-                                class="img-fluid"
-                                src="images/location.svg"
-                                alt="location"
-                            /><span class="fw-bold ps-1">Gulshan</span>
-                        </div>
-                    </div>
+                <div class="row px-2 my-4 justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="row g-2">
+                            <div class="col-sm-3">
+                                <div
+                                    class="bg-white rounded py-3 d-flex justify-content-center align-items-center"
+                                >
+                                    <i class="bi bi-geo-alt me-2"></i>
+                                    <span class="fw-bold">Gulshan</span>
+                                </div>
+                            </div>
 
-                    <div class="col-sm-9 my-2">
-                        <input
-                            class="bg-white py-3 w-100 ps-3 input-field rounded"
-                            placeholder="Find your service here e.g. AC, Car, Facial ..."
-                        />
+                            <div class="col-sm-9">
+                                <input
+                                    class="input-field py-3 w-100 ps-3 rounded"
+                                    type="text"
+                                    placeholder="Search services: AC Repair, Cleaning, Beauty, Plumbing..."
+                                    aria-label="Search services"
+                                />
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -182,89 +186,149 @@
         </div>
 
         <!-- For Your Home Section -->
-        <div class="container my-3">
-            <h2 class="h4 fw-bold my-4">For Your Home</h2>
-            <div class="row">
+        <div class="container my-5">
+            <h2 class="h3 fw-bold mb-4">For Your Home</h2>
+            <div class="row g-4">
                 <div class="col-md-3 col-sm-6">
-                    <img
-                        class="img-fluid rounded mx-auto d-block"
-                        src="images/h1.jpg"
-                        alt="for your home"
-                    />
-                    <h3 class="text-center h6 fw-bold my-2">
-                        Gas/Stove Repair Services
-                    </h3>
+                    <div
+                        class="card border-0 h-100 shadow-sm"
+                        style="transition: all 0.3s ease"
+                    >
+                        <img
+                            class="card-img-top"
+                            src="images/h1.jpg"
+                            alt="Gas and stove repair services"
+                        />
+                        <div class="card-body">
+                            <h3 class="card-title h6 fw-bold">
+                                Gas/Stove Repair
+                            </h3>
+                        </div>
+                    </div>
                 </div>
                 <div class="col-md-3 col-sm-6">
-                    <img
-                        class="img-fluid rounded mx-auto d-block"
-                        src="images/h2.jpg"
-                        alt="for your home"
-                    />
-                    <h3 class="text-center h6 fw-bold my-2">
-                        Plumbing Services
-                    </h3>
+                    <div
+                        class="card border-0 h-100 shadow-sm"
+                        style="transition: all 0.3s ease"
+                    >
+                        <img
+                            class="card-img-top"
+                            src="images/h2.jpg"
+                            alt="Professional plumbing services"
+                        />
+                        <div class="card-body">
+                            <h3 class="card-title h6 fw-bold">
+                                Plumbing Services
+                            </h3>
+                        </div>
+                    </div>
                 </div>
                 <div class="col-md-3 col-sm-6">
-                    <img
-                        class="img-fluid rounded mx-auto d-block"
-                        src="images/h3.jpg"
-                        alt="for your home"
-                    />
-                    <h3 class="text-center h6 fw-bold my-2">
-                        Painting Services
-                    </h3>
+                    <div
+                        class="card border-0 h-100 shadow-sm"
+                        style="transition: all 0.3s ease"
+                    >
+                        <img
+                            class="card-img-top"
+                            src="images/h3.jpg"
+                            alt="Professional painting services"
+                        />
+                        <div class="card-body">
+                            <h3 class="card-title h6 fw-bold">
+                                Painting Services
+                            </h3>
+                        </div>
+                    </div>
                 </div>
                 <div class="col-md-3 col-sm-6">
-                    <img
-                        class="img-fluid rounded mx-auto d-block"
-                        src="images/h4.jpg"
-                        alt="for your home"
-                    />
-                    <h3 class="text-center h6 fw-bold my-2">Home Services</h3>
+                    <div
+                        class="card border-0 h-100 shadow-sm"
+                        style="transition: all 0.3s ease"
+                    >
+                        <img
+                            class="card-img-top"
+                            src="images/h4.jpg"
+                            alt="Home maintenance and repair services"
+                        />
+                        <div class="card-body">
+                            <h3 class="card-title h6 fw-bold">
+                                Home Maintenance
+                            </h3>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
 
         <!-- Recommended -->
-        <div class="container my-3">
-            <h2 class="h4 fw-bold my-4">Recommended</h2>
-            <div class="row">
+        <div class="container my-5">
+            <h2 class="h3 fw-bold mb-4">Recommended For You</h2>
+            <div class="row g-4">
                 <div class="col-md-3 col-sm-6">
-                    <img
-                        class="img-fluid rounded mx-auto d-block"
-                        src="images/r1.jpg"
-                        alt="recommended"
-                    />
-                    <h3 class="text-center h6 fw-bold my-2">AC Service</h3>
+                    <div
+                        class="card border-0 h-100 shadow-sm"
+                        style="transition: all 0.3s ease"
+                    >
+                        <img
+                            class="card-img-top"
+                            src="images/r1.jpg"
+                            alt="Professional AC repair and maintenance services"
+                        />
+                        <div class="card-body">
+                            <h3 class="card-title h6 fw-bold">AC Service</h3>
+                        </div>
+                    </div>
                 </div>
                 <div class="col-md-3 col-sm-6">
-                    <img
-                        class="img-fluid rounded mx-auto d-block"
-                        src="images/r2.jpg"
-                        alt="recommended"
-                    />
-                    <h3 class="text-center h6 fw-bold my-2">Salon Care</h3>
+                    <div
+                        class="card border-0 h-100 shadow-sm"
+                        style="transition: all 0.3s ease"
+                    >
+                        <img
+                            class="card-img-top"
+                            src="images/r2.jpg"
+                            alt="Professional salon and beauty care services"
+                        />
+                        <div class="card-body">
+                            <h3 class="card-title h6 fw-bold">
+                                Salon & Beauty
+                            </h3>
+                        </div>
+                    </div>
                 </div>
                 <div class="col-md-3 col-sm-6">
-                    <img
-                        class="img-fluid rounded mx-auto d-block"
-                        src="images/r3.jpg"
-                        alt="recommended"
-                    />
-                    <h3 class="text-center h6 fw-bold my-2">
-                        House Shifting Service
-                    </h3>
+                    <div
+                        class="card border-0 h-100 shadow-sm"
+                        style="transition: all 0.3s ease"
+                    >
+                        <img
+                            class="card-img-top"
+                            src="images/r3.jpg"
+                            alt="Professional house shifting and moving services"
+                        />
+                        <div class="card-body">
+                            <h3 class="card-title h6 fw-bold">
+                                House Shifting
+                            </h3>
+                        </div>
+                    </div>
                 </div>
                 <div class="col-md-3 col-sm-6">
-                    <img
-                        class="img-fluid rounded mx-auto d-block"
-                        src="images/r4.jpg"
-                        alt="recommended"
-                    />
-                    <h3 class="text-center h6 fw-bold my-2">
-                        One Demand Driver
-                    </h3>
+                    <div
+                        class="card border-0 h-100 shadow-sm"
+                        style="transition: all 0.3s ease"
+                    >
+                        <img
+                            class="card-img-top"
+                            src="images/r4.jpg"
+                            alt="Professional driver and transportation services"
+                        />
+                        <div class="card-body">
+                            <h3 class="card-title h6 fw-bold">
+                                Professional Driver
+                            </h3>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -272,69 +336,81 @@
         <!-- Why Choose Us -->
         <div class="container-fluid why-choose-us-container mt-5 py-5">
             <div class="container">
-                <div class="d-flex align-items-center">
+                <div class="d-flex align-items-center mb-3">
                     <div class="line mb-1 me-2"></div>
-                    <h2 class="text-uppercase features-title">Why Choose Us</h2>
+                    <h2 class="text-uppercase features-title mb-0">
+                        Why Choose Us
+                    </h2>
                 </div>
-                <h3 class="h2 fw-bold mt-2">
-                    Because we care about your safety..
+                <h3 class="h2 fw-bold mt-2 mb-4">
+                    Trusted by thousands, trusted for quality
                 </h3>
 
                 <div class="row align-items-center mt-5">
                     <div class="col-lg-5">
                         <div class="row align-items-center">
-                            <div class="col-sm-6 col-6 px-2 my-3">
+                            <div class="col-sm-6 col-6 px-2 mb-4">
                                 <div
                                     class="bg-white p-4 d-flex justify-content-center align-items-center rounded"
                                 >
-                                    <img
-                                        class="img-fluid me-2"
-                                        width="50"
-                                        src="images/f1.jpg"
-                                        alt="why choose us"
-                                    />
-                                    <h2 class="h6 fw-bold">Ensuring Masks</h2>
+                                    <i
+                                        class="bi bi-shield-check me-2"
+                                        style="
+                                            font-size: 1.5rem;
+                                            color: #0066cc;
+                                        "
+                                    ></i>
+                                    <h4 class="h6 fw-bold mb-0">
+                                        Verified Pros
+                                    </h4>
                                 </div>
                             </div>
-                            <div class="col-sm-6 col-6 px-2 my-3">
+                            <div class="col-sm-6 col-6 px-2 mb-4">
                                 <div
                                     class="bg-white p-4 d-flex justify-content-center align-items-center rounded"
                                 >
-                                    <img
-                                        class="img-fluid me-2"
-                                        width="50"
-                                        src="images/f2.jpg"
-                                        alt="why choose us"
-                                    />
-                                    <h2 class="h6 fw-bold">24/7 Support</h2>
+                                    <i
+                                        class="bi bi-clock-history me-2"
+                                        style="
+                                            font-size: 1.5rem;
+                                            color: #0066cc;
+                                        "
+                                    ></i>
+                                    <h4 class="h6 fw-bold mb-0">
+                                        24/7 Support
+                                    </h4>
                                 </div>
                             </div>
-                            <div class="col-sm-6 col-6 px-2 my-3">
+                            <div class="col-sm-6 col-6 px-2 mb-4">
                                 <div
                                     class="bg-white p-4 d-flex justify-content-center align-items-center rounded"
                                 >
-                                    <img
-                                        class="img-fluid me-2"
-                                        width="50"
-                                        src="images/f3.jpg"
-                                        alt="why choose us"
-                                    />
-                                    <h2 class="h6 fw-bold">
-                                        Sanitising Hands & Equipment
-                                    </h2>
+                                    <i
+                                        class="bi bi-hand-thumbs-up me-2"
+                                        style="
+                                            font-size: 1.5rem;
+                                            color: #0066cc;
+                                        "
+                                    ></i>
+                                    <h4 class="h6 fw-bold mb-0">
+                                        Quality Service
+                                    </h4>
                                 </div>
                             </div>
-                            <div class="col-sm-6 col-6 px-2 my-3">
+                            <div class="col-sm-6 col-6 px-2 mb-4">
                                 <div
                                     class="bg-white p-4 d-flex justify-content-center align-items-center rounded"
                                 >
-                                    <img
-                                        class="img-fluid me-2"
-                                        width="50"
-                                        src="images/f4.jpg"
-                                        alt="why choose us"
-                                    />
-                                    <h2 class="h6 fw-bold">Ensuring Gloves</h2>
+                                    <i
+                                        class="bi bi-lock me-2"
+                                        style="
+                                            font-size: 1.5rem;
+                                            color: #0066cc;
+                                        "
+                                    ></i>
+                                    <h4 class="h6 fw-bold mb-0">
+                                        Secure & Safe
+                                    </h4>
                                 </div>
                             </div>
                         </div>
@@ -343,7 +419,7 @@
                         <img
                             class="img-fluid rounded mx-auto d-block"
                             src="images/why-choose-us.jpg"
-                            alt="why choose us"
+                            alt="Why choose Sheba.xyz services"
                         />
                     </div>
                 </div>
@@ -352,19 +428,37 @@
 
         <!-- Count -->
         <div class="container-fluid count-container">
-            <div class="container py-4">
+            <div class="container py-5">
                 <div class="row align-items-center justify-content-center">
-                    <div class="col-md-4 my-3">
-                        <h2 class="text-center h1 fw-bold">15,000 +</h2>
-                        <h3 class="text-center h5">Service Providers</h3>
+                    <div class="col-md-4 text-center my-3">
+                        <div>
+                            <h2 class="h1 fw-bold mb-2">15,000+</h2>
+                            <h3
+                                class="h6 fw-bold text-uppercase letter-spacing"
+                            >
+                                Service Providers
+                            </h3>
+                        </div>
                     </div>
-                    <div class="col-md-4 my-3">
-                        <h2 class="text-center h1 fw-bold">2,00,000 +</h2>
-                        <h3 class="text-center h5">Order Served</h3>
+                    <div class="col-md-4 text-center my-3">
+                        <div>
+                            <h2 class="h1 fw-bold mb-2">2,00,000+</h2>
+                            <h3
+                                class="h6 fw-bold text-uppercase letter-spacing"
+                            >
+                                Orders Served
+                            </h3>
+                        </div>
                     </div>
-                    <div class="col-md-4 my-3">
-                        <h2 class="text-center h1 fw-bold">1,00,000 +</h2>
-                        <h3 class="text-center h5">5 Star Received</h3>
+                    <div class="col-md-4 text-center my-3">
+                        <div>
+                            <h2 class="h1 fw-bold mb-2">1,00,000+</h2>
+                            <h3
+                                class="h6 fw-bold text-uppercase letter-spacing"
+                            >
+                                5-Star Ratings
+                            </h3>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -373,11 +467,15 @@
         <!-- How it works -->
         <div id="features" class="container-fluid my-5 py-5">
             <div class="container">
-                <div class="d-flex align-items-center">
+                <div class="d-flex align-items-center mb-3">
                     <div class="line mb-1 me-2"></div>
-                    <h2 class="text-uppercase features-title">How it works</h2>
+                    <h2 class="text-uppercase features-title mb-0">
+                        How it works
+                    </h2>
                 </div>
-                <h3 class="h2 fw-bold mt-3">Easiest way to get a service</h3>
+                <h3 class="h2 fw-bold mt-2 mb-4">
+                    Simple steps to get the service you need
+                </h3>
 
                 <div class="row align-items-center mt-5">
                     <div class="col-lg-6">
@@ -406,11 +504,12 @@
                             </div>
 
                             <div class="feature-description ms-5">
-                                <h2 class="h5 fw-bold">Select the Service</h2>
-                                <h3 class="features-title">
-                                    Pick the service you are looking for- from
-                                    the website or the app.
-                                </h3>
+                                <h4 class="h5 fw-bold">Select Your Service</h4>
+                                <p class="features-title mb-0">
+                                    Browse and select from hundreds of services
+                                    available on our platform—from our website
+                                    or mobile app.
+                                </p>
                             </div>
                         </div>
 
@@ -431,12 +530,12 @@
                             </div>
 
                             <div class="feature-description ms-5">
-                                <h2 class="h5 fw-bold">Pick your schedule</h2>
-                                <h3 class="features-title">
-                                    Pick your convenient date and time to avail
-                                    the service. Pick the service provider based
-                                    on their rating.
-                                </h3>
+                                <h4 class="h5 fw-bold">Choose Your Schedule</h4>
+                                <p class="features-title mb-0">
+                                    Pick your preferred date and time. Select a
+                                    service provider based on their ratings and
+                                    reviews to ensure quality service.
+                                </p>
                             </div>
                         </div>
 
@@ -457,14 +556,14 @@
                             </div>
 
                             <div class="feature-description ms-5">
-                                <h2 class="h5 fw-bold">
-                                    Place Your Order & Relax
-                                </h2>
-                                <h3 class="features-title">
-                                    Review and place the order. Now just sit
-                                    back and relax. We’ll assign the expert
-                                    service provider’s schedule for you.
-                                </h3>
+                                <h4 class="h5 fw-bold">
+                                    Relax & Enjoy Service
+                                </h4>
+                                <p class="features-title mb-0">
+                                    Confirm your booking and relax. Our verified
+                                    professional will arrive on time and deliver
+                                    exceptional service every time.
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -475,28 +574,29 @@
         <!-- Testimonial -->
         <div class="container-fluid testimonial-container my-5 py-5">
             <div class="container">
-                <div class="d-flex align-items-center">
+                <div class="d-flex align-items-center mb-3">
                     <div class="line mb-1 me-2"></div>
-                    <h2 class="text-uppercase features-title">
-                        Some Happy Faces
+                    <h2 class="text-uppercase features-title mb-0">
+                        Customer Testimonials
                     </h2>
                 </div>
-                <h3 class="h2 fw-bold mt-3">
-                    Real Happy Customers, Real Stories
+                <h3 class="h2 fw-bold mt-3 mb-4">
+                    Real Customers, Real Stories
                 </h3>
 
                 <div class="row justify-content-center align-items-center">
                     <div class="col-lg-6 mt-5">
                         <div class="testimonial-description p-4 h5">
                             <p class="lh-lg fst-italic">
-                                "It was my marriage and wasn’t getting schedule
-                                from any beauty parlor. So, I downloaded
-                                Sheba.xyz app and found that it has all of my
-                                requirements. The beautician arrived in time and
-                                was really amazing. Thank you.
+                                "Sheba.xyz made finding the perfect service so
+                                easy! The professional arrived on time, was
+                                polite, and delivered excellent work. Highly
+                                recommended!"
                             </p>
-                            <h3 class="h6 fw-bold">- Zeba Fariba</h3>
-                            <h4 class="features-title">Management Trainee</h4>
+                            <h3 class="h6 fw-bold mb-1">Zeba Fariba</h3>
+                            <h4 class="features-title mb-0">
+                                Management Trainee
+                            </h4>
                         </div>
                     </div>
                     <div class="col-lg-6 mt-5">
@@ -524,42 +624,51 @@
                     class="col-lg-7 d-flex justify-content-center align-items-center"
                 >
                     <div class="">
-                        <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center mb-3">
                             <div class="line mb-1 me-2"></div>
-                            <h2 class="text-uppercase features-title">
+                            <h2 class="text-uppercase features-title mb-0">
                                 Download Our App
                             </h2>
                         </div>
-                        <h3 class="h2 fw-bold mt-3">
-                            Any Service, Any Time, Anywhere.
+                        <h3 class="h2 fw-bold mt-2 mb-3">
+                            Any Service, Any Time, Anywhere
                         </h3>
-                        <p class="mt-3">
-                            Give us your mobile number. You’ll get an SMS with
-                            the app download link.
+                        <p class="text-muted mb-4" style="font-size: 1rem">
+                            Download our app and book professional services in
+                            seconds. Enter your mobile number to get the
+                            download link.
                         </p>
-                        <input
-                            class="border py-3 w-75 ps-3 h6 rounded input-field"
-                            type="number"
-                            placeholder="Type your mobile number"
-                        />
-                        <button
-                            class="py-3 px-4 app-btn border-0 text-white rounded"
-                        >
-                            Get the app
-                        </button>
-                        <div class="d-flex flex-wrap gap-3 mt-3">
-                            <img
-                                class="img-fluid"
-                                width="150"
-                                src="images/play-store.png"
-                                alt="play store download"
+                        <div class="d-flex gap-2 mb-4">
+                            <input
+                                class="input-field py-3 ps-3 flex-grow-1"
+                                type="tel"
+                                placeholder="Enter your mobile number"
+                                aria-label="Mobile number for app download"
                             />
-                            <img
-                                class="img-fluid"
-                                width="150"
-                                src="images/app-store.png"
-                                alt="app store download"
-                            />
+                            <button class="app-btn border-0 text-white">
+                                Get App
+                            </button>
+                        </div>
+                        <p class="text-muted mb-3" style="font-size: 0.9rem">
+                            Or download from:
+                        </p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#" title="Download from Google Play Store">
+                                <img
+                                    class="img-fluid"
+                                    width="140"
+                                    src="images/play-store.png"
+                                    alt="Google Play Store"
+                                />
+                            </a>
+                            <a href="#" title="Download from Apple App Store">
+                                <img
+                                    class="img-fluid"
+                                    width="140"
+                                    src="images/app-store.png"
+                                    alt="Apple App Store"
+                                />
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -573,14 +682,17 @@
             <div class="container">
                 <div class="row">
                     <div class="col-lg-8 col-md-7 col-sm-6 col-12">
-                        <h2 class="h4 fw-bold">
-                            Can’t find your desired service? Let us know 24/7 in
-                            16516.
+                        <h2 class="h3 fw-bold mb-3">
+                            Can't find the service you need?
                         </h2>
-                        <button
-                            class="py-3 px-4 app-btn border-0 text-white rounded mt-3 h6"
-                        >
-                            Request a service
+                        <p class="text-muted mb-4" style="font-size: 1rem">
+                            We're always here to help! Our 24/7 support team is
+                            ready to assist you with any service requests or
+                            inquiries.
+                        </p>
+                        <button class="app-btn border-0 text-white">
+                            <i class="bi bi-telephone me-2"></i>Request a
+                            Service
                         </button>
                     </div>
                     <div
@@ -602,11 +714,12 @@
                 <div class="row g-4 text-center text-md-start">
                     <!-- Brand -->
                     <div class="col-12 col-md-6 col-lg-4">
-                        <h5 class="fw-bold mb-3">Cheap Sheba.xyz</h5>
-                        <p class="text-muted">
-                            We provide trusted and professional home services at
-                            your convenience. Book easily from our website or
-                            mobile app.
+                        <h5 class="fw-bold mb-3">Sheba.xyz</h5>
+                        <p>
+                            Your trusted platform for professional home
+                            services. We connect you with verified, experienced
+                            service providers for all your needs. Book easily
+                            from our website or mobile app.
                         </p>
 
                         <!-- Social Icons -->
@@ -679,9 +792,9 @@
                 <div
                     class="d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start pb-4"
                 >
-                    <p class="mb-2 mb-md-0 text-muted">
-                        © 2026 Developed by Nafiz Kamal Talha | All rights
-                        reserved
+                    <p class="mb-2 mb-md-0">
+                        © 2024 Sheba.xyz. All rights reserved. | Designed &
+                        Developed by Nafiz Kamal Talha
                     </p>
                 </div>
             </div>
